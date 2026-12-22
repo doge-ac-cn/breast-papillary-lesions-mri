@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Analysis code: Comparison of Radiologist Assessment, DCE-MRI Radiomics and Deep Learning for Differentiating Benign from Malignant Intraductal Papillary Lesions of the Breast"
+message: "If you use this code, please cite the accompanying manuscript once published."
+type: software
+authors:
+  - name: "the study authors"
+version: 1.0.0
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/doge-ac-cn/breast-papillary-lesions-mri"
+keywords:
+  - breast MRI
+  - intraductal papillary lesions
+  - radiomics
+  - deep learning
+  - ADC
+  - BI-RADS

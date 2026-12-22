@@ -1,0 +1,68 @@
+{
+ "clinical": {
+  "all_test": {
+   "n": 70,
+   "n_pos": 24,
+   "slope": 3.5,
+   "intercept": -0.109,
+   "brier": 0.141,
+   "ece10": 0.19
+  }
+ },
+ "radiomics": {
+  "all_test": {
+   "n": 70,
+   "n_pos": 24,
+   "slope": 1.72,
+   "intercept": 0.58,
+   "brier": 0.1843,
+   "ece10": 0.1107
+  }
+ },
+ "dl": {
+  "all_test": {
+   "n": 70,
+   "n_pos": 24,
+   "slope": 3.082,
+   "intercept": 0.188,
+   "brier": 0.2051,
+   "ece10": 0.1172
+  }
+ },
+ "C+R": {
+  "all_test": {
+   "n": 70,
+   "n_pos": 24,
+   "slope": 1.198,
+   "intercept": 0.355,
+   "brier": 0.1207,
+   "ece10": 0.1584
+  },
+  "birads4a": {
+   "n": 25,
+   "n_pos": 6,
+   "slope": 1.437,
+   "intercept": 0.253,
+   "brier": 0.1265,
+   "ece10": 0.1649
+  }
+ },
+ "C+R+DL": {
+  "all_test": {
+   "n": 70,
+   "n_pos": 24,
+   "slope": 1.169,
+   "intercept": 0.355,
+   "brier": 0.1212,
+   "ece10": 0.1707
+  },
+  "birads4a": {
+   "n": 25,
+   "n_pos": 6,
+   "slope": 1.427,
+   "intercept": 0.293,
+   "brier": 0.127,
+   "ece10": 0.1749
+  }
+ }
+}

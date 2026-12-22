@@ -1,0 +1,18 @@
+calibration analysis
+Table 1:
+  short    benign 7.99±5.00 | malignant 13.36±10.07 | P=1.939e-07
+  vol      benign 901.76±2819.65 | malignant 4181.07±8704.38 | P=6.684e-08
+  density  benign 1759.81±570.25 | malignant 1686.92±486.96 | P=0.1096
+4A: AUC 0.851 (0.669-1.000) | rate 6/25 24.0% (11.5-43.4) | below .3 17/25 68.0% (48.4-82.8) | missed 1/6 16.7% (3.0-56.4)
+Calibration (slope [95% CI], intercept, Brier, ECE):
+  clin     3.50 [2.45-7.63]  -0.11  0.141  0.190  (valid boot 2000)
+  rad      1.72 [0.78-3.36]  0.58  0.184  0.111  (valid boot 2000)
+  dl       3.08 [1.32-5.45]  0.19  0.205  0.117  (valid boot 2000)
+  cr       1.20 [0.83-2.25]  0.35  0.121  0.158  (valid boot 2000)
+  crdl     1.17 [0.81-2.13]  0.36  0.121  0.171  (valid boot 2000)
+  cr_4a    1.44 [0.52-171.10]  0.25  0.126  0.165  (valid boot 1997)
+  crdl_4a  1.43 [0.57-12.20]  0.29  0.127  0.175  (valid boot 1997)
+  ext_acq0 0.46 [0.25-0.81]  0.65  0.232  0.199  (valid boot 2000)
+  ext_acq1 0.31 [0.12-0.60]  0.43  0.242  0.212  (valid boot 2000)
+  ext_acq4 0.39 [0.12-0.82]  0.46  0.231  0.203  (valid boot 2000)
+saved: calibration_analysis/results/calibration_analysis_results.json

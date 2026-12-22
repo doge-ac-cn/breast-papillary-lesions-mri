@@ -1,0 +1,29 @@
+{
+ "grid": {
+  "n": 99,
+  "first": 0.01,
+  "last": 0.99,
+  "step": 0.01
+ },
+ "range": {
+  "lo": 0.01,
+  "hi": 0.68,
+  "n_grid_points": 68,
+  "contiguous": true,
+  "lo_fmt": "0.01",
+  "hi_fmt": "0.68"
+ },
+ "above_biopsy_all": {
+  "lo": 0.01,
+  "hi": 0.99
+ },
+ "above_biopsy_none": {
+  "lo": 0.01,
+  "hi": 0.68,
+  "first_threshold_without_benefit": 0.6900000000000001
+ },
+ "ties_with_biopsy_all": 0
+}
+values: {"t_0_2": {"threshold": 0.2, "net_benefit_model": 0.12000000000000001, "net_benefit_all": 0.04999999999999999}, "t_0_3": {"threshold": 0.3, "net_benefit_model": 0.14857142857142858, "net_benefit_all": -0.08571428571428574}, "t_0_4": {"threshold": 0.4, "net_benefit_model": 0.06666666666666665, "net_benefit_all": -0.2666666666666667}, "t_0_24": {"threshold": 0.24000000000000002, "net_benefit_model": 0.12421052631578948, "net_benefit_all": -2.7755575615628914e-17}}
+max: {'threshold': 0.01, 'value': 0.23272727272727273}
+written dca_range/results/dca_range_results.json
